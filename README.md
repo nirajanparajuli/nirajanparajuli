@@ -1,95 +1,96 @@
-\<h1 align="center"> AI Engineer in Training | Builder of Future Intelligence\</h1>\
-\
-\<h2 align="center">\<b>Nirajan Parajuli\</b>\</h2>\
-\<h3 align="center">Aspiring AI Engineer | Python • LLMs • LangChain • FastAPI\</h3>\
-\
-\<p align="center">\
-&#x20;   \<em>“Welcome to the runway of an AI engineer in training — where ideas take off and models find their orbit.”\</em>\
-\</p>\
-\
-\---\
-\
-\<p align="center">\
-&#x20; \<a href="https\://github.com/NirajanParajuli">\
-&#x20;   \<img src="https\://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=FFA500&center=true&vCenter=true&width=850&lines=Hi+there+👋+I'm+Nirajan+Parajuli;Aspiring+AI+Engineer;Exploring+LLMs+%26+LangChain;Building+Intelligent+Systems+Step+by+Step" alt="Typing SVG" />\
-&#x20; \</a>\
-\</p>\
-\
-\---\
-\
-\## 👋 About Me\
-\
-🧩 A passionate beginner AI engineer learning how machines \*\*think, learn, and create\*\*.  \
-🚀 Exploring how to build \*\*LLM-powered applications\*\* from scratch to deployment.  \
-📚 On a mission to turn \*\*thoughts into code\*\* and ideas into working intelligent systems.\
-\
-🎯 \*\*Current Focus\*\*\
-\- Mastering \*\*Python\*\* for AI  \
-\- Learning \*\*LangChain & LLM architecture\*\*  \
-\- Backend development with \*\*FastAPI\*\*  \
-\- Cloud deployment with \*\*AWS\*\*  \
-\
-🎓 Pursuing \*\*Electronics & Computer Engineering\*\* at \*\*IOE, WRC\*\*  \
-Aiming to blend hardware intuition with intelligent software systems.\
-\
-\---\
-\
-\## 🛠️ Tech Stack I’m Exploring\
-\
-\<p align="center">\
-\
-\<!-- Programming & Core -->\
-\<img src="https\://img.shields.io/badge/Python-333?style=flat&logo=python" />\
-\<img src="https\://img.shields.io/badge/Jupyter-333?style=flat&logo=jupyter" />\
-\<img src="https\://img.shields.io/badge/NumPy-333?style=flat&logo=numpy" />\
-\<img src="https\://img.shields.io/badge/Pandas-333?style=flat&logo=pandas" />\
-\<img src="https\://img.shields.io/badge/Matplotlib-333?style=flat&logo=plotly" />\
-\
-\<!-- AI & ML -->\
-\<img src="https\://img.shields.io/badge/TensorFlow-333?style=flat&logo=tensorflow" />\
-\<img src="https\://img.shields.io/badge/PyTorch-333?style=flat&logo=pytorch" />\
-\<img src="https\://img.shields.io/badge/Scikit--learn-333?style=flat&logo=scikitlearn" />\
-\<img src="https\://img.shields.io/badge/OpenAI-333?style=flat&logo=openai" />\
-\<img src="https\://img.shields.io/badge/LangChain-333?style=flat&logo=data" />\
-\
-\<!-- Backend & Deployment -->\
-\<img src="https\://img.shields.io/badge/FastAPI-333?style=flat&logo=fastapi" />\
-\<img src="https\://img.shields.io/badge/Docker-333?style=flat&logo=docker" />\
-\<img src="https\://img.shields.io/badge/Git-333?style=flat&logo=git" />\
-\<img src="https\://img.shields.io/badge/GitHub-333?style=flat&logo=github" />\
-\<img src="https\://img.shields.io/badge/AWS-333?style=flat&logo=amazonaws" />\
-\
-\<!-- IDE -->\
-\<img src="https\://img.shields.io/badge/VSCode-333?style=flat&logo=visualstudiocode" />\
-\
-\</p>\
-\
-\---\
-\
-\## 📘 Learning Projects\
-\
-\### 🤖 \*\*[LLM-Basics]\(https\://github.com/yourusername/llm-basics)\*\*\
-Early experiments with OpenAI APIs, prompt engineering, and foundational LLM interactions.\
-\
-\### 🦜 \*\*[LangChain-Lab]\(https\://github.com/yourusername/langchain-lab)\*\*\
-My sandbox to explore LangChain components — agents, tools, chains, and retrieval systems.\
-\
-\### ⚙️ \*\*[AI-Playground]\(https\://github.com/yourusername/ai-playground)\*\*\
-A creative space for Python + ML mini-projects and experimentation.\
-\
-\### 🌐 \*\*[FastAPI-First]\(https\://github.com/yourusername/fastapi-first)\*\*\
-Learning backend fundamentals and building deployable APIs for AI applications.\
-\
-\---\
-\
-\## 🛸 Final Words\
-\
-\> \_“AI isn’t just about algorithms — it’s about teaching machines to think, one project and one idea at a time.”\_\
-\
-\---\
-\
-\<p align="center">\
-&#x20; \<img src="https\://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:58A6FF&height=120&section=footer"/>\
-\</p>\
+Here are both to copy. Use the copy button on each block.
 
-here is my readme.md just change according to it
+**1. `README.md`:** [open the editor](https://github.com/nirajanparajuli/nirajanparajuli/edit/main/README.md), delete everything, paste this and commit.
+
+```markdown
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=180&section=header&text=Nirajan%20Parajuli&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=AI%20Agent%20Developer&descAlignY=57" alt="Nirajan Parajuli, AI Agent Developer" />
+</p>
+
+<h3 align="center">AI Agent Developer | Python, RAG, LLM Integration &amp; Automation</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFA500&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B+I'm+Nirajan;AI+Agent+Developer;Building+AI+agents+and+RAG+apps;Automating+real+workflows+with+LLMs" alt="Typing introduction" />
+</p>
+
+## 👋 About Me
+
+I help businesses turn AI ideas into practical applications through **Python**, **Large Language Models**, API integrations and intelligent automation.
+
+My focus is building AI solutions that go beyond basic chatbots: applications that retrieve information, use external tools, process data and automate repetitive workflows.
+
+🎓 **Electronics & Computer Engineering**, IOE, WRC
+
+## 🎯 What I Focus On
+
+<p align="center">
+  <img src="./skills.svg" width="700" alt="Skill areas: AI agents, RAG, LLM integration, MCP, Python backend, automation" />
+</p>
+
+| Area | What I build |
+| --- | --- |
+| 🤖 **AI Agent Development** | Agent workflows, tool calling and multi-step task execution |
+| 📚 **RAG Applications** | Document assistants using embeddings, vector databases and semantic search |
+| 🧠 **LLM Integration** | OpenAI and other LLM APIs inside practical applications |
+| 🔌 **MCP Integration** | AI apps connected to external tools and services through Model Context Protocol |
+| ⚡ **Python Backends** | Services and REST APIs with FastAPI |
+| 🔁 **Workflow Automation** | APIs, databases and AI models connected to streamline business processes |
+
+## 🛠️ Technologies & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-333?style=for-the-badge&logo=python" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-333?style=for-the-badge&logo=fastapi" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/OpenAI_API-333?style=for-the-badge" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/LangChain-333?style=for-the-badge&logo=langchain" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-333?style=for-the-badge&logo=langgraph" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/MCP-333?style=for-the-badge&logo=modelcontextprotocol" alt="MCP" />
+  <img src="https://img.shields.io/badge/REST_APIs-333?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/PostgreSQL-333?style=for-the-badge&logo=postgresql" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/ChromaDB-333?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/Git-333?style=for-the-badge&logo=git" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-333?style=for-the-badge&logo=github" alt="GitHub" />
+</p>
+
+## 🧭 My Approach
+
+A good AI solution should be more than an impressive demo. It should solve a real problem, give reliable results, handle errors properly and stay maintainable.
+
+I start by understanding your requirements, design a suitable solution, write clean code and communicate clearly throughout development.
+
+---
+
+<h3 align="center">🚀 Let's turn your AI idea into a working solution.</h3>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=120&section=footer" alt="" />
+</p>
+```
+
+**2. `skills.svg` (the image):** [create the new file](https://github.com/nirajanparajuli/nirajanparajuli/new/main?filename=skills.svg), paste this and commit.
+
+```xml
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="800" height="460" rx="14" fill="#0D1117"/>
+<polygon points="400,70 610,145 610,315 400,390 190,315 190,145" fill="#7ee072" fill-opacity=".12" stroke="#3d6b43" stroke-width="2"/>
+<line x1="400" y1="230" x2="400" y2="70" stroke="#7ee072" stroke-width="3"/>
+<circle cx="400" cy="70" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="400" y="48" text-anchor="middle" font-size="20" fill="#c9d1d9">AI Agents</text>
+<line x1="400" y1="230" x2="610" y2="145" stroke="#7ee072" stroke-width="3"/>
+<circle cx="610" cy="145" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="610" y="123" text-anchor="middle" font-size="20" fill="#c9d1d9">RAG</text>
+<line x1="400" y1="230" x2="610" y2="315" stroke="#7ee072" stroke-width="3"/>
+<circle cx="610" cy="315" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="610" y="351" text-anchor="middle" font-size="20" fill="#c9d1d9">LLM Integration</text>
+<line x1="400" y1="230" x2="400" y2="390" stroke="#7ee072" stroke-width="3"/>
+<circle cx="400" cy="390" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="400" y="426" text-anchor="middle" font-size="20" fill="#c9d1d9">MCP</text>
+<line x1="400" y1="230" x2="190" y2="315" stroke="#7ee072" stroke-width="3"/>
+<circle cx="190" cy="315" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="190" y="351" text-anchor="middle" font-size="20" fill="#c9d1d9">Python Backend</text>
+<line x1="400" y1="230" x2="190" y2="145" stroke="#7ee072" stroke-width="3"/>
+<circle cx="190" cy="145" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="190" y="123" text-anchor="middle" font-size="20" fill="#c9d1d9">Automation</text>
+<circle cx="400" cy="230" r="58" fill="#161b22" stroke="#7ee072" stroke-width="4"/>
+<text x="400" y="226" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">AI Agent</text><text x="400" y="252" text-anchor="middle" font-size="17" fill="#7ee072">Developer</text></svg>
+```
