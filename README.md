@@ -1,6 +1,3 @@
-**1. `README.md`:** [open the editor](https://github.com/nirajanparajuli/nirajanparajuli/edit/main/README.md), delete everything, paste this and commit.
-
-```markdown
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=180&section=header&text=Nirajan%20Parajuli&fontColor=ffffff&fontSize=48&fontAlignY=35&desc=AI%20Agent%20Developer&descAlignY=57" alt="Nirajan Parajuli, AI Agent Developer" />
 </p>
@@ -63,11 +60,7 @@ I start by understanding your requirements, design a suitable solution, write cl
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=120&section=footer" alt="" />
 </p>
-```
 
-**2. `skills.svg` (the image):** [create the new file](https://github.com/nirajanparajuli/nirajanparajuli/new/main?filename=skills.svg), paste this and commit.
-
-```xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI,Helvetica,Arial,sans-serif">
 <rect width="800" height="460" rx="14" fill="#0D1117"/>
 <polygon points="400,70 610,145 610,315 400,390 190,315 190,145" fill="#7ee072" fill-opacity=".12" stroke="#3d6b43" stroke-width="2"/>
