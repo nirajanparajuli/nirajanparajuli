@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="800" height="460" rx="14" fill="#0D1117"/>
+<polygon points="400,70 610,145 610,315 400,390 190,315 190,145" fill="#7ee072" fill-opacity=".12" stroke="#3d6b43" stroke-width="2"/>
+<line x1="400" y1="230" x2="400" y2="70" stroke="#7ee072" stroke-width="3"/>
+<circle cx="400" cy="70" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="400" y="48" text-anchor="middle" font-size="20" fill="#c9d1d9">AI Agents</text>
+<line x1="400" y1="230" x2="610" y2="145" stroke="#7ee072" stroke-width="3"/>
+<circle cx="610" cy="145" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="610" y="123" text-anchor="middle" font-size="20" fill="#c9d1d9">RAG</text>
+<line x1="400" y1="230" x2="610" y2="315" stroke="#7ee072" stroke-width="3"/>
+<circle cx="610" cy="315" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="610" y="351" text-anchor="middle" font-size="20" fill="#c9d1d9">LLM Integration</text>
+<line x1="400" y1="230" x2="400" y2="390" stroke="#7ee072" stroke-width="3"/>
+<circle cx="400" cy="390" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="400" y="426" text-anchor="middle" font-size="20" fill="#c9d1d9">MCP</text>
+<line x1="400" y1="230" x2="190" y2="315" stroke="#7ee072" stroke-width="3"/>
+<circle cx="190" cy="315" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="190" y="351" text-anchor="middle" font-size="20" fill="#c9d1d9">Python Backend</text>
+<line x1="400" y1="230" x2="190" y2="145" stroke="#7ee072" stroke-width="3"/>
+<circle cx="190" cy="145" r="7" fill="#fff" stroke="#7ee072" stroke-width="4"/>
+<text x="190" y="123" text-anchor="middle" font-size="20" fill="#c9d1d9">Automation</text>
+<circle cx="400" cy="230" r="58" fill="#161b22" stroke="#7ee072" stroke-width="4"/>
+<text x="400" y="226" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">AI Agent</text><text x="400" y="252" text-anchor="middle" font-size="17" fill="#7ee072">Developer</text></svg>
