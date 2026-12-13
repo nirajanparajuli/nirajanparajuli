@@ -1,5 +1,3 @@
-Here are both to copy. Use the copy button on each block.
-
 **1. `README.md`:** [open the editor](https://github.com/nirajanparajuli/nirajanparajuli/edit/main/README.md), delete everything, paste this and commit.
 
 ```markdown
